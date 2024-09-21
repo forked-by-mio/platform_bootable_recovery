@@ -103,8 +103,10 @@ int Device::HandleMenuKey(int key, bool visible) {
     case BTN_DPAD_UP:
       return kHighlightUp;
 
+    case KEY_PAGEUP:
     case KEY_SCROLLUP:
       return kScrollUp;
+    case KEY_PAGEDOWN:
     case KEY_SCROLLDOWN:
       return kScrollDown;
 
@@ -118,10 +120,13 @@ int Device::HandleMenuKey(int key, bool visible) {
 
     case KEY_HOME:
     case KEY_HOMEPAGE:
+    case KEY_LEFTMETA:
+    case KEY_RIGHTMETA:
       return kGoHome;
 
     case KEY_BACKSPACE:
     case KEY_BACK:
+    case KEY_ESC:
       return kGoBack;
 
     case KEY_AGAIN:
